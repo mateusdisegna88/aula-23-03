@@ -1,9 +1,9 @@
 let altura = 2
-let largura = 2
- if (largura == altura){
+let largura = 3
+ if (largura == altura)
 console.log("quadrado")
- }else {
+ else 
 console.log("retangulo")
- }
+ 
 
  
